@@ -1,0 +1,7 @@
+Decimal,Mode,Alpha Tag,Description,Tag,Category
+1001,D,Fire Disp,Example Fire Dispatch,Fire Dispatch,Example Fire
+1002,D,Fire Tac 1,Example Fire Tactical 1,Fire Tac,Example Fire
+2001,D,EMS Disp,Example EMS Dispatch,EMS Dispatch,Example EMS
+3001,D,PD Patrol 1,Example Police Patrol 1,Law Dispatch,Example Police
+3002,E,PD Tac 1,Example Police Tactical 1 (encrypted),Law Tac,Example Police
+9001,D,Works 1,Example Public Works,Public Works,Example Services

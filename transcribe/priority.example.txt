@@ -1,0 +1,4 @@
+# Priority talkgroups (Tag = Fire Dispatch or EMS Dispatch), also non-encrypted. Re-run make_allowlist.py to refresh.
+# Format: id  # name | tag | mode
+1001  # Fire Disp | Fire Dispatch | D
+2001  # EMS Disp | EMS Dispatch | D

@@ -1,0 +1,14 @@
+{
+  "groups": [
+    {"name": "Fire and EMS", "blurb": "Fire and ambulance dispatch and fireground channels."},
+    {"name": "Police", "blurb": "Police patrol and tactical channels."},
+    {"name": "Public services", "blurb": "Public works and other city services."}
+  ],
+  "category_map": {
+    "Example Fire": "Fire and EMS",
+    "Example EMS": "Fire and EMS",
+    "Example Police": "Police",
+    "Example Services": "Public services"
+  },
+  "default_group": "Other channels"
+}

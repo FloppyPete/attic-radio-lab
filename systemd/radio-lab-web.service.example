@@ -1,0 +1,17 @@
+# Copy to ~/.config/systemd/user/radio-lab-web.service and replace INSTALL_DIR (see the transcribe unit).
+[Unit]
+Description=Attic Radio Lab status page (read-only)
+After=network-online.target
+
+[Service]
+EnvironmentFile=INSTALL_DIR/config/radio-lab.env
+ExecStart=/usr/bin/python3 INSTALL_DIR/web/app.py
+Restart=always
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target

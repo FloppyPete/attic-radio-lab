@@ -1,0 +1,34 @@
+# Recordings, transcripts, logs, databases: never commit call content
+trunk-recorder/recordings/
+trunk-recorder/logs/
+*.m4a
+*.wav
+*.mp3
+*.stt.json
+*.log
+*.db
+*.sqlite
+*.sqlite3
+failures.json
+worker.lock
+
+# Your real (local) config; only the *.example files are tracked
+trunk-recorder/config.json
+trunk-recorder/talkgroups.csv
+transcribe/allowlist.txt
+transcribe/priority.txt
+web/encrypted_tgs.txt
+web/groups.json
+config/radio-lab.env
+.env
+*.env
+!*.env.example
+
+# Python / editor / backups
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.bak
+*.bak-*
+*.tmp
